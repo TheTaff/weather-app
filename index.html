@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Прогноз погоды</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1 class="app__title">Прогноз погоды</h1>
+    <p class="app__subtitle">Узнай погоду в любом городе мира</p>
+
+    <form class="search" id="search-form">
+      <input
+        type="text"
+        id="city-input"
+        class="search__input"
+        placeholder="Введите город (например, Москва)"
+        required
+      />
+      <button type="submit" class="search__button">Найти</button>
+    </form>
+
+    <div id="status" class="status"></div>
+
+    <div id="weather" class="weather weather--hidden">
+      <div class="weather__header">
+        <div>
+          <h2 class="weather__city" id="weather-city"></h2>
+          <p class="weather__country" id="weather-country"></p>
+        </div>
+        <img class="weather__icon" id="weather-icon" alt="Иконка погоды" />
+      </div>
+
+      <p class="weather__temp" id="weather-temp"></p>
+      <p class="weather__desc" id="weather-desc"></p>
+
+      <div class="weather__details">
+        <div class="weather__detail">
+          <span class="weather__detail-label">Влажность</span>
+          <span class="weather__detail-value" id="weather-humidity"></span>
+        </div>
+        <div class="weather__detail">
+          <span class="weather__detail-label">Ветер</span>
+          <span class="weather__detail-value" id="weather-wind"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
