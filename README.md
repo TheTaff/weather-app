@@ -7,6 +7,9 @@ CSS3 (flexbox, адаптивная верстка, карточный инте�
 JavaScript (ES6+, fetch, async/await)
 OpenWeather API (текущая погода по городу)
 
+Живое демо (страницы GitHub): https://thetaff.github.io/weather-app/
+Репозиторий: https://github.com/TheTaff/weather-app
+
 Функциональность
 Ввод города в поисковой строке и запрос погоды по нажатию на кнопку или Enter
 
